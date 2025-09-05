@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+header {
+  background: #8a2be2;
+  color: #fff;
+  padding: 15px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+header ul li {
+  margin: 0 15px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+header ul li .btn {
+  background: #fff;
+  color: #8a2be2;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.hero .highlight {
+  color: #8a2be2;
+}
+
+.hero-image {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-image img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-image .tag {
+  position: absolute;
+  background: #8a2be2;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 0.8rem;
+}
+
+.hero-image .left {
+  left: -120px;
+  top: 40%;
+}
+
+.hero-image .right {
+  right: -120px;
+  top: 40%;
+}
+
+.social-links {
+  background: #111;
+  padding: 15px 0;
+}
+
+.social-links ul {
+  display: flex;
+  justify-content: center;
+  color: #fff;
+}
+
+.social-links li {
+  margin: 0 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.about {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to bottom right, #d1c4e9, #b39ddb);
+  color: #fff;
+}
+
+.about h2 {
+  font-size: 2rem;
+}
+
+.about h2 span {
+  color: #fff;
+  font-weight: bold;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.stat {
+  margin: 0 20px;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: linear-gradient(135deg, #8a2be2, #7b1fa2);
+  color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-text {
+  max-width: 400px;
+}
+
+.service-text h3 {
+  margin-bottom: 15px;
+}
+
+.progress {
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.testimonial {
+  background: #2c2c54;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.testimonial blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.testimonial .author {
+  font-weight: bold;
+}
+
+.contact {
+  text-align: center;
+  padding: 50px 20px;
+  background: #000;
+  color: #fff;
+}
+
+.contact .highlight {
+  color: #8a2be2;
+}
+
+form {
+  margin-top: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 2px solid #555;
+  background: transparent;
+  color: #fff;
+  outline: none;
+}
+
+form textarea {
+  min-height: 100px;
+}
+
+form .btn {
+  background: linear-gradient(135deg, #8a2be2, #7b1fa2);
+  padding: 10px 30px;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  background: #000;
+  color: #fff;
+  padding: 15px 0;
+}
+
+footer .highlight {
+  color: #8a2be2;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Sri</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#contact" >contact</a></li>
+          <li><a href="#" class="btn">Let's Talk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <h1>I'm <span class="highlight">Srinithi.</span> I will create a web design that can give value to your company</h1>
+    <div class="hero-image">
+      <div class="tag left">UI/UX Designer <br><span>3 Years</span></div>
+      <div class="tag right">Web Developer <br><span>3 Years</span></div>
+    </div>
+  </section>
+
+
+  <section class="social-links">
+    <ul>
+      <li>Dribbble</li>
+      <li>LinkedIn</li>
+      <li>Medium</li>
+      <li>Behance</li>
+    </ul>
+  </section>
+
+  <section class="about">
+    <div class="about-text">
+      <h2>About <span>Me.</span></h2>
+      <p>I am a dedicated and enthusiastic second-year undergraduate student currently pursuing a bachelor's degree of Information Technology at Nandha Arts And Science College. With a strong interest in Data Analysis, I am eager to expand my knowledge through practical experiences. I am a quick learner, a team player, and passionate about applying my academic learning to real-world challenges. I am actively seeking opportunities to grow professionally and contribute meaningfully in dynamic environments..</p>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <h3>4K</h3>
+        <p>Projects Done</p>
+      </div>
+      <div class="stat">
+        <h3>2K</h3>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat">
+        <h3>9K</h3>
+        <p>Clients Worldwide</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service-card">
+      <h3>Web Design</h3>
+      <p>Creative and modern web designs for your company.</p>
+    </div>
+    <div class="service-card">
+      <h3>UI/UX Design</h3>
+      <p>Designing user-friendly interfaces with focus on experience.</p>
+    </div>
+    <div class="service-text">
+      <h3>What I Can Do To Help Build Your Product</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vulputate eros ut velit tristique, eu imperdiet odio mattis.</p>
+      <h4>Sri</h4>
+      <div class="progress">
+        <p>+52.5% Total Revenue</p>
+        <p>+67.5% Engagement</p>
+      </div>
+    </div>
+  </section>
+  <section class="testimonial">
+    <blockquote>
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus."
+    </blockquote>
+    <p class="author">John Wick <span>Manager</span></p>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Send me a <span class="highlight">message</span>, I will be in touch with you shortly.</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Enter Your Email">
+      </div>
+      <input type="text" placeholder="Your Subject">
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+  <footer>
+    <p>Created by <span class="highlight">Sri</span> | All rights reserved</p>
+  </footer>
+</body>
+</html>
